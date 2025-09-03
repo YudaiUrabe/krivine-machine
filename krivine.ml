@@ -48,10 +48,6 @@ let (//) map entries = List.fold_left(fun acc(key, value) -> StringMap.add key v
 
 
 
-
-
-
-
 (* SEMANTICS of Krivine's machine *)
 
 (* transition relation for the Krivine's machine *)
